@@ -3,9 +3,11 @@ import React from 'react';
 interface HippoProps {
   size?: number;
   className?: string;
+  mood?: string; // Added to satisfy usage in Passport.tsx
 }
 
-export const HippoCharacter: React.FC<HippoProps> = ({ size = 100, className = '' }) => {
+export const HippoCharacter: React.FC<HippoProps> = ({ size = 100, className = '', mood }) => {
+  // Mood can be used to alter expression in future, currently defaults to happy
   return (
     <svg 
       width={size} 
